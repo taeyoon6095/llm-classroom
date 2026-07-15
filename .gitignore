@@ -1,0 +1,32 @@
+# === 비밀값 — 절대 커밋 금지 ===
+*.secrets.env
+telegram.secrets.env
+.env
+*.token
+
+# === 실습 중 생기는 개인 산출물(원하면 주석 처리해 커밋) ===
+# knowledge/, memory/, output/, progress/ 는 각자 실습 결과라 기본은 추적하되,
+# 민감정보가 들어갈 수 있으면 아래 주석을 풀어 제외하세요.
+# knowledge/raw/
+# memory/
+# output/
+# progress/
+
+# === 도구 설정(개인 환경) ===
+.claude/settings.local.json
+.codex/config.toml
+
+# === 빌드 산출물 ===
+*.class
+9-llm-agent-team-java/out/
+9-llm-agent-team-java/target/
+
+# === 테스트 로그(8단계) ===
+8-관제팀-보고와알림/logs/*.log
+
+# === OS/편집기 ===
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

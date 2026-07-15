@@ -1,0 +1,12 @@
+# 빌드 산출물
+build/
+target/
+*.jar
+*.class
+
+# 실행 결과 (LLM 출력)
+out/
+
+# 비밀값
+.env
+*.secrets.env
